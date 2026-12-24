@@ -214,7 +214,7 @@ and [deployment](DEPLOYMENT.md#current-hd-prototype-release).
 
 ### Room-Scoped Original And HD Loading
 
-The selected release is `https://d3gutt3a0gjwwo.cloudfront.net/room-streaming-v1/manifest-scene2803-v3.json`.
+The selected release is `https://d2q6sub042tcs6.cloudfront.net/room-streaming-v1/manifest-portable-v4.json`.
 Native menu/save/load/delete/credits assets and fonts are included in the shared
 preload before Escape is accepted. This brings the original startup bundle to
 29,294,592 bytes, still below 32 MiB; opening the menu must not trigger a cold read.

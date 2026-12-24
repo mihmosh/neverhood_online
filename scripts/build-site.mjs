@@ -70,7 +70,9 @@ async function verifySources(root, runtime, extractor, demo) {
   return manifest;
 }
 
-export async function buildSite({ root = project, demoManifestURL = process.env.NEVERHOOD_DEMO_MANIFEST_URL } = {}) {
+export async function buildSite({ root = project, demoManifestURL = process.env.NEVERHOOD_DEMO_MANIFEST_URL,
+  production = process.env.VERCEL_ENV === 'production' } = {}) {
+  if (production && !demoManifestURL) throw new Error('Set NEVERHOOD_DEMO_MANIFEST_URL in the Vercel project settings: the HD demo has no other address source.');
   const runtime = await readDescriptor(root, 'runtime');
   const extractor = await readDescriptor(root, 'extractor');
   let demo;

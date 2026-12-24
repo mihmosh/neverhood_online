@@ -150,11 +150,12 @@ and every puzzle path are not yet certified.
 Set this Vercel build-time environment variable, then redeploy:
 
 ```text
-NEVERHOOD_DEMO_MANIFEST_URL=https://d3gutt3a0gjwwo.cloudfront.net/full-game-lossless-v1/manifest.json
+NEVERHOOD_DEMO_MANIFEST_URL=https://d2q6sub042tcs6.cloudfront.net/room-streaming-v1/manifest-portable-v4.json
 ```
 
-The checked-in `web/hd-demo/config.json` already selects that S3/CloudFront
-release; the build variable explicitly overrides it. The host must allow anonymous
+The variable is the only source of this address: the checked-in
+`web/hd-demo/config.json` holds `null`, and a Vercel production build without the
+variable fails. The host must allow anonymous
 CORS GET/HEAD. Updating a Vercel variable requires a new deployment of the updated
 frontend, not just the old two-room code. Use `npm run build`, output `dist`, and
 Node.js 22.x. AWS credentials are not needed by Vercel or the browser.
@@ -169,7 +170,7 @@ not a declaration that game/media redistribution rights have been resolved.
 
 Local QA can serve a prepared release using `NEVERHOOD_DEMO_DIR`; browser fixtures
 can explicitly select its loopback `/__private-demo/manifest.json`. This does not
-override the normal page's checked-in public URL. `prepare:demo -- --room-index`
+override the normal page's deployed public URL. `prepare:demo -- --room-index`
 uses mapped lossless room ZIPs and the full original-file inventory; select
 `--runtime web/public/runtime/runtime.json`. `build:demo-data` nonvideo/repack
 modes and `build:demo-runtime` describe historical fixtures, not the current
@@ -178,7 +179,7 @@ full-game deployment. Original-video delivery can be audited independently:
 ```sh
 node scripts/verify-demo-videos.mjs \
   --originals private-assets/upscaling/full-game-v1/original-files.json \
-  --release https://d3gutt3a0gjwwo.cloudfront.net/full-game-lossless-v1/manifest.json
+  --release https://d2q6sub042tcs6.cloudfront.net/full-game-lossless-v1/manifest.json
 ```
 
 The comparison on `/hd-demo/` uses two small, cropped screenshot previews hosted

@@ -54,9 +54,17 @@ Vercel build status alone does not prove that the deployed requests work.
 ## Current HD Prototype Release
 
 The selected release is now `room-streaming-v1`, including the approved static
-window and seven-gesture cursor. The committed config and Vercel build command pin
-`https://d3gutt3a0gjwwo.cloudfront.net/room-streaming-v1/manifest.json`; the command
-overrides the older project environment value. The compiled runtime is unchanged.
+window and seven-gesture cursor. Its address comes only from the Vercel Production
+environment variable, which holds the full manifest URL:
+
+```text
+NEVERHOOD_DEMO_MANIFEST_URL=https://d2q6sub042tcs6.cloudfront.net/room-streaming-v1/manifest-portable-v4.json
+```
+
+The committed `web/hd-demo/config.json` keeps `manifestURL: null`, and a production
+build without the variable fails. Changing it requires a redeploy. CloudFront is the
+separate `neverhood-demo-cdn` stack (`tools/cdn/hd-demo-cloudfront.json`); deleting it
+takes the live demo offline. The compiled runtime is unchanged.
 Original BLBs use pinned 64 KiB ranges through the external sparse FS/Worker;
 HD ZIP members use independent pinned ranges. Bootstrap, rooms, neighbors and
 original navigation movies are described separately. No EC2/GPU processing is
@@ -74,11 +82,10 @@ The following `full-game-lossless-v1` description is the preserved full-download
 reference release, not the selected startup behavior.
 
 The current source prototype uses the unchanged full-game runtime, not the
-historical bounded two-room binary. `web/hd-demo/config.json` selects the existing
-S3/CloudFront release. A Vercel build may explicitly select it with:
+historical bounded two-room binary. A Vercel build may explicitly select it with:
 
 ```text
-NEVERHOOD_DEMO_MANIFEST_URL=https://d3gutt3a0gjwwo.cloudfront.net/full-game-lossless-v1/manifest.json
+NEVERHOOD_DEMO_MANIFEST_URL=https://d2q6sub042tcs6.cloudfront.net/full-game-lossless-v1/manifest.json
 ```
 
 Use Node.js 22.x, `npm run build` and output `dist`; no AWS credentials belong in
@@ -97,7 +104,7 @@ of the public Vercel frontend:
 ```sh
 node scripts/verify-demo-videos.mjs \
   --originals private-assets/upscaling/full-game-v1/original-files.json \
-  --release https://d3gutt3a0gjwwo.cloudfront.net/full-game-lossless-v1/manifest.json
+  --release https://d2q6sub042tcs6.cloudfront.net/full-game-lossless-v1/manifest.json
 ```
 
 Publish only the explicitly prepared release under `releases/hd-demo/`, with

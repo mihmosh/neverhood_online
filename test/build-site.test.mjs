@@ -131,12 +131,17 @@ test('demo runtime is optional, but publishing it requires matching ABI and corr
     sources.binaries.push({ name: `demo-runtime/${name}`, bytes: bytes.length, sha256: createHash('sha256').update(bytes).digest('hex') });
   }
   await file('web/public/sources/manifest.json', JSON.stringify(sources));
-  const out = await buildSite({ root, demoManifestURL: 'https://assets.example.test/v1/manifest.json' });
+  const out = await buildSite({ root, production: true, demoManifestURL: 'https://assets.example.test/v1/manifest.json' });
   assert.ok((await readFile(join(out, 'demo-runtime/scummvm.wasm'))).equals(wasm));
   assert.equal(JSON.parse(await readFile(join(root, 'dist/hd-demo/config.json'))).manifestURL, 'https://assets.example.test/v1/manifest.json');
   await assert.rejects(buildSite({ root, demoManifestURL: 'http://assets.example.test/v1/manifest.json' }), /HTTPS/);
   await file('web/public/demo-runtime/render-abi.json', JSON.stringify({ wasmSHA256: '0'.repeat(64) }));
   await assert.rejects(buildSite({ root }), /Invalid bounded demo/);
+});
+
+test('production builds require the demo manifest address from the environment', async t => {
+  const { root } = await fixture(t);
+  await assert.rejects(buildSite({ root, production: true, demoManifestURL: undefined }), /NEVERHOOD_DEMO_MANIFEST_URL/);
 });
 
 test('packaged output serves as static files without exposing the Node server or catch-all HTML', async t => {
@@ -164,7 +169,8 @@ test('Vercel uses the static output directory and sets worker isolation headers'
   const config = JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8'));
   assert.equal(config.framework, null);
   const demo = JSON.parse(await readFile(new URL('../web/hd-demo/config.json', import.meta.url), 'utf8'));
-  assert.equal(config.buildCommand, `NEVERHOOD_DEMO_MANIFEST_URL=${demo.manifestURL} npm run build`);
+  assert.equal(demo.manifestURL, null, 'The release address comes only from the Vercel environment');
+  assert.equal(config.buildCommand, 'npm run build');
   assert.equal(config.outputDirectory, 'dist');
   assert.equal(config.functions, undefined);
   assert.equal(config.rewrites, undefined);

@@ -131,7 +131,7 @@ measured separately from the model's intrinsic temporal inconsistency.
 The full-game extension uses the existing external compositor and version-2 room
 ZIP/cache loader. The stock full-game JS/WASM remains unchanged. The current
 CloudFront manifest is
-`https://d3gutt3a0gjwwo.cloudfront.net/full-game-lossless-v1/manifest.json`.
+`https://d2q6sub042tcs6.cloudfront.net/full-game-lossless-v1/manifest.json`.
 Original videos remain in the seven original BLBs (638,122,574 shared startup
 bytes), not room-local HD downloads. `scripts/verify-demo-videos.mjs` verified
 every original byte over HTTPS and counted 551 retained Smacker resources;

@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || '/tmp/kilo/node_modules/playwright');
-const directory = '/home/mosha/neverhood-upscaling/data/animation-tests/comparison-v1';
+const directory = new URL('../tools/upscaling/lab/data/animation-tests/comparison-v1', import.meta.url).pathname;
 const manifest = JSON.parse(await readFile(`${directory}/manifest.json`, 'utf8'));
 assert.equal(manifest.completedSequences, 20);
 assert.equal(manifest.comparedSourceFrames, 464);

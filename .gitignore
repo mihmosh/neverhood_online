@@ -36,6 +36,11 @@
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+credentials*.json
+.claude/
+.vscode/
 .DS_Store
 
 # Upstream checkout and local build toolchains

@@ -154126,8 +154126,8 @@
     {
       "component": "project-build-sources",
       "path": ".gitignore",
-      "bytes": 1427,
-      "sha256": "91c3d2457e0c1d02d0e8d5294e26061d0ae92673d8e4a9bb477e4187e16b5d0d"
+      "bytes": 1475,
+      "sha256": "9047d8dc58a492093d147b29fcfb91a359d077dd08665107cce0a999c0a2ab10"
     },
     {
       "component": "project-build-sources",
@@ -154174,14 +154174,14 @@
     {
       "component": "project-build-sources",
       "path": "docs/ARCHITECTURE.md",
-      "bytes": 24720,
-      "sha256": "cfc3289c7d1edeedccf7305cbb9d64daa60b7da4156957e183fed9b7469531e4"
+      "bytes": 24719,
+      "sha256": "b9f22cc9713beb04045d2ab061dd4f3671b49edc60be1da61a6ca37e69adb7d4"
     },
     {
       "component": "project-build-sources",
       "path": "docs/DEPLOYMENT.md",
-      "bytes": 11198,
-      "sha256": "cea17f5222b03e8147248ba173f416aedb6a7f7e221903e30e8ac12b5a2742f0"
+      "bytes": 11462,
+      "sha256": "5e48f6420068b10f66a7af339a9cb25bd50b46742f810d21caeef75ac156df1d"
     },
     {
       "component": "project-build-sources",
@@ -154203,9 +154203,15 @@
     },
     {
       "component": "project-build-sources",
+      "path": "docs/RESTORATION_HISTORY.md",
+      "bytes": 8943,
+      "sha256": "26b5dfa94ea48c8b184462cec403fd987cdd3d9bb08ab405bd586f9be1d0eb24"
+    },
+    {
+      "component": "project-build-sources",
       "path": "docs/ROOM_HD_RESTORATION.md",
-      "bytes": 19921,
-      "sha256": "d4994590de5fa86e810032bb233cb52caf71c05305cebb26c1f6cb4afb6b7346"
+      "bytes": 20173,
+      "sha256": "4d3b88d241d17b956f7104df1e9fba1d84821dca46267ac3ccb7e0555de6680e"
     },
     {
       "component": "project-build-sources",
@@ -154222,8 +154228,8 @@
     {
       "component": "project-build-sources",
       "path": "docs/WORLD_3D_VIDEO.md",
-      "bytes": 8012,
-      "sha256": "f71cb24924f509d6cab6d742ffb99cf9729958a94fc54a29a9d0e021f99766db"
+      "bytes": 8193,
+      "sha256": "9239bbce373908cc1dfca126da8ca7aa5fdc2633a6c9c13e8b24cfaec3ab6c59"
     },
     {
       "component": "project-build-sources",
@@ -154240,8 +154246,8 @@
     {
       "component": "project-build-sources",
       "path": "README.md",
-      "bytes": 27423,
-      "sha256": "6a6c1377e4d526572b2a309bd83b07f369114bcc756451d93dbc2dbe91e7d9e2"
+      "bytes": 27558,
+      "sha256": "eaa9edc419835ed4ca889f402216dd3d8d4754dd6ce7c5b10e612bd9783dce72"
     },
     {
       "component": "project-build-sources",
@@ -154270,8 +154276,8 @@
     {
       "component": "project-build-sources",
       "path": "scripts/build-demo-cursor.mjs",
-      "bytes": 4926,
-      "sha256": "1f68178fce4a06147b865a2c0a8398b8afbbfc805f8ba2238e744840d6bec992"
+      "bytes": 4931,
+      "sha256": "13d47a8c03f8fa767fe631775329622c89fe0e79fb1a9a9960c775d1c08e7aea"
     },
     {
       "component": "project-build-sources",
@@ -154300,8 +154306,8 @@
     {
       "component": "project-build-sources",
       "path": "scripts/build-site.mjs",
-      "bytes": 11343,
-      "sha256": "b1ccb3dba41061e161c55b6131676bab50b90c4c90c3e50ce430c998dd7b62b6"
+      "bytes": 11562,
+      "sha256": "145e83654ab430629165641c1a2b570f213174eec5465ff945b1733b207a057a"
     },
     {
       "component": "project-build-sources",
@@ -154402,8 +154408,8 @@
     {
       "component": "project-build-sources",
       "path": "scripts/prepare-room-baselines.mjs",
-      "bytes": 3460,
-      "sha256": "a10a97cacbe78ef0d48706f8c6e689826e732eb57b861f79076dc2fa520951e7"
+      "bytes": 3457,
+      "sha256": "8733762417cc49c25ad32858e686f63b1d14af70a7869f8995b218786fa5edf3"
     },
     {
       "component": "project-build-sources",
@@ -154516,8 +154522,8 @@
     {
       "component": "project-build-sources",
       "path": "test/browser-animation-comparison.mjs",
-      "bytes": 4293,
-      "sha256": "31a1ccaa5053098c2d17a921e2f7203520856a9606e04387b904ee1a6da8dd59"
+      "bytes": 4319,
+      "sha256": "7e57594b136045da8f4d6721e37505c7373ce995e34cc2535b40520c2a04782d"
     },
     {
       "component": "project-build-sources",
@@ -154582,14 +154588,14 @@
     {
       "component": "project-build-sources",
       "path": "test/browser-room1-autoload.mjs",
-      "bytes": 10787,
-      "sha256": "081118394689426cf0de34cc6bc6c0b63d7a23deb4bf884ae254969bd8b17ce2"
+      "bytes": 10813,
+      "sha256": "29bb01ebb4e4a240bcb94f7d56a3ca5c0947c0dab88b5addfb6b6599497b9529"
     },
     {
       "component": "project-build-sources",
       "path": "test/browser-room1-pack.mjs",
-      "bytes": 30338,
-      "sha256": "74dc6c8b58a31bbbbc4f14ceae79ccc81d7d7a55549c8efb0dbbea09f65f49e8"
+      "bytes": 30364,
+      "sha256": "a2a1f9728076825a5caf47ba84bdc8c897d8558b4a8f4f5014059faf488383a2"
     },
     {
       "component": "project-build-sources",
@@ -154600,8 +154606,8 @@
     {
       "component": "project-build-sources",
       "path": "test/browser-room2-gallery.mjs",
-      "bytes": 4024,
-      "sha256": "340069ae46c2582b16e98506368f6df578b5c19d59edb6a3efbc6b3640d8cbaf"
+      "bytes": 4050,
+      "sha256": "ea52ee5fa95ba695741a41d446a362ef4abc310553595c835d7bc91bb3f796f1"
     },
     {
       "component": "project-build-sources",
@@ -154624,8 +154630,8 @@
     {
       "component": "project-build-sources",
       "path": "test/build-site.test.mjs",
-      "bytes": 12291,
-      "sha256": "dc8f98455376afbc39c14a9e634e3da1f61ad6ad99a01a05239739a6a0d52429"
+      "bytes": 12621,
+      "sha256": "40a0a7e56e704a005f807601069b4a82b599fce5e4e0090f1d7cd0ee04d21e61"
     },
     {
       "component": "project-build-sources",
@@ -155314,8 +155320,8 @@
     {
       "component": "project-build-sources",
       "path": "tools/upscaling/gemini/README.md",
-      "bytes": 12750,
-      "sha256": "92c9485d28b2be640886d61c2463567478e39fcdc805ea318e1f4172c6f271b3"
+      "bytes": 12849,
+      "sha256": "6c4f9087b8fab5c42c8577a964c8051723ffd83e22573acf122bd85312b9e0c1"
     },
     {
       "component": "project-build-sources",
@@ -155343,6 +155349,1218 @@
     },
     {
       "component": "project-build-sources",
+      "path": "tools/upscaling/lab/.gitignore",
+      "bytes": 55,
+      "sha256": "cdb249b8c1d1bf50bbd90cb9a36e80e71ba5ee58bf043c7e252ed3977b2a6114"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/docs/GEOMETRY_PLAN.md",
+      "bytes": 4222,
+      "sha256": "1f7ed39a8bc8b8a38df1f53ff2cccc55ddcff5d02dfa47a160dfc0054d69ff71"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/docs/OMEGA_SPACE.md",
+      "bytes": 9960,
+      "sha256": "217d227be07dfd903777949ecb181e9bed4616a19fa6a4773de5501247cacfb2"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/docs/ROOM_BASELINES.md",
+      "bytes": 12789,
+      "sha256": "1ad26ce4e9d1d688ea224a86cef862f916282cbf0cd3fc0cc31c64e90f1a24e3"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/evidence/hd-fork-probe.json",
+      "bytes": 2300,
+      "sha256": "82f2d43e1782d7d822b85a1b4c3020a2f194f06a9865cca16d8df7a1e39c8294"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/evidence/interpretation.json",
+      "bytes": 8916,
+      "sha256": "a1c68464fdf33acbe0ef30974c8503bc80299c75251396632d04928cf101de13"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/evidence/original-scripts.sha256",
+      "bytes": 19585,
+      "sha256": "2a30906b854a0a108ca03cbfa62dd17ecb806e7847b2bfcfcbedccf883db4d64"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/evidence/results.json",
+      "bytes": 59784,
+      "sha256": "f01e8e20df96a4880e7b03be98577837e880c2cd3e5cc18fab841802e4c6055a"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/README.md",
+      "bytes": 3759,
+      "sha256": "30cc069445161e6f5fb882f44762f7bd6635b982b960cd74eed26ced4eea7327"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/analyze_seedvr2_probe.py",
+      "bytes": 29725,
+      "sha256": "6ac3692015754efd12f34e1f680e73f560a5d8ed6b1f56ce6220520c78b3a1d4"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/animation_benchmark.py",
+      "bytes": 17564,
+      "sha256": "9a3eb867f43162904eb8bf18c9cde7189f4e60dd69f2ab3aee34d175c7df9986"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/compare_animations.py",
+      "bytes": 9022,
+      "sha256": "07a70ad3086c7669207c3c194888def2ee6540136f29524b3a7a9b1e70c8dc88"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_bootstrap.py",
+      "bytes": 566,
+      "sha256": "80d5be63852c649fc2550bb40824b88ac8c23a47edc9ae680c980c7d1ad409c8"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_handcheck.py",
+      "bytes": 1701,
+      "sha256": "ffee64be7fca66dfb3d46c012b9c08d3f8279e038763a7f3c06c3f2b0b3d3dd1"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_handmodel.py",
+      "bytes": 11901,
+      "sha256": "e239977074497f9d6cf44991d4522dcd44656bd0aa112367f0d989b3d0b29bca"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_handrender.py",
+      "bytes": 1190,
+      "sha256": "f7bfb94244f4bbaf014898ee3933e807978249ffeebeaa960c12b26ff3a031e8"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_handreview.py",
+      "bytes": 7413,
+      "sha256": "a061011150a736acf80a01b8dc0722c3395b0838ed08908c4e0ecc1b44a1af88"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_mcp.py",
+      "bytes": 2987,
+      "sha256": "16c08485b65d3d07501e6f5571b884ed522c5a5d76415853c87cce236297df02"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_prepare.py",
+      "bytes": 3861,
+      "sha256": "5001c1df4ba95616e97f00abffa6967d161f0354f85cb28d6ed3487731b70643"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_refine.py",
+      "bytes": 4193,
+      "sha256": "ef04f4338064a9b867d368589ba2c6c75d890411962c9a86a93de606708e1f42"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_render.py",
+      "bytes": 1574,
+      "sha256": "d1a041c21c1078ed0c14a718d66e087b43e1b1ec4fca2597627d9d19d82d6a2a"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_scene.py",
+      "bytes": 6385,
+      "sha256": "ab073d9ef9ba0bb7d1a43fff8d67dc21666be6afc973c3f5ac5170282310e87e"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_sculpt_check.py",
+      "bytes": 3505,
+      "sha256": "898e2cbb6654e85973fe67de31eef2918b2e620a69537385499a3bd6033b4aaf"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_sculpt_render.py",
+      "bytes": 2156,
+      "sha256": "ca8ba0d02ec21234fb7a8f6888b549864472b8a7c3e16065755cbaf43908a475"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_blender_sculpt.py",
+      "bytes": 10953,
+      "sha256": "6c8be9ed99e603df2f5cf5b9d13bf87c76fb61d98d30775bc945b0dc678aacad"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_candidates.py",
+      "bytes": 10532,
+      "sha256": "4e96118f882227c6353f1d5c0c192a4b04d56c99714b195760af052aa2a9a143"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_clay_check.py",
+      "bytes": 3113,
+      "sha256": "b59afb888d9067564a3c15d9d835e4e78a37f172493d259eb3d27f11a1055a7a"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_clay_coherent.py",
+      "bytes": 1569,
+      "sha256": "f3793dab0eda65b95a669c18ba134bda5ae9a7a25f46a075ca8286766762a88c"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_clay_fit.py",
+      "bytes": 5492,
+      "sha256": "e2b8547648a422e35a343d5983c7081cc6096c2c73708cdc73c4a4be4e6ec66b"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_clay_geometry.py",
+      "bytes": 5118,
+      "sha256": "7e767f714eb4f7460c8cf9fb8af546ce4da40a84b9f266dbd9ff98aacfb55252"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_clay_render.py",
+      "bytes": 2485,
+      "sha256": "4b9cbcdda9a83145d6b05ad0718b0573410a7fafd5cf9b820bbe3f0406aa03fe"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_clay_review.py",
+      "bytes": 4640,
+      "sha256": "36ec6b2b56d46c7ddc51c3dfca29b4b12579e8f768fd45350f0cf31f88f2ac62"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_clay_round_tip.py",
+      "bytes": 1206,
+      "sha256": "456fbfe46b7e6ab2a6d243403721410dcf80d7bc7188659bc8ed56f0c376a7a9"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_clay_scene.py",
+      "bytes": 9929,
+      "sha256": "763645a5f1bb86d278979c40629c86dc23513389d23e6375c440aaa88d378201"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_engine.py",
+      "bytes": 22842,
+      "sha256": "2e18d95eeeee201cf1e259a5e13665fb6f8d8d19b74f6f26d7ed9313235ee76d"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_review.mjs",
+      "bytes": 16867,
+      "sha256": "e7621629ff641a4f126c9978209095b48c36f12bea7b63c1b7f1c4d92ef2504e"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_study.py",
+      "bytes": 7175,
+      "sha256": "355d19f2b83b9a664eab78c5d60d40cd544315403c9ba86ffe68369feb641172"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/cursor_validate.py",
+      "bytes": 8329,
+      "sha256": "553f45e6e9791012caf21fbd4e7c732a80476426701c85742a4769547a660308"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/export_backgrounds.mjs",
+      "bytes": 9151,
+      "sha256": "ddd8ce2c92641c5e7bccb8d46a6c5377614e9e020623a78d866989677edfc9ed"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/export_locations.mjs",
+      "bytes": 24145,
+      "sha256": "44e7ae96c36490b850efa145717dbb70c0a026fe26b76aad09b508afb3739a6a"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/export_sprite_set.py",
+      "bytes": 16569,
+      "sha256": "692877f0c3fdd676961a064a74bcc3766f0c4c8050d0bfa9cc179d3cd4027e46"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/gpu_sprite_smoke.py",
+      "bytes": 14063,
+      "sha256": "76a40834f15c4367db8555d97154c9c3b1813d06b4d76ddd0f70d0a2b5f81fc1"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/neural_sprite.py",
+      "bytes": 12510,
+      "sha256": "e6784814064e1833d4d0ab88eaecf9374a919b7a995d43d0965df53b416c328b"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/prepare_seedvr2_probe.py",
+      "bytes": 10736,
+      "sha256": "24c10cc6ebd2a00db90e53c898f198adc5fffbe79366005c0d96e9b76aab455b"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/prepare.py",
+      "bytes": 4952,
+      "sha256": "6f5b8f3367d3bbf695bb428f2f15d814c0c9350734144781de2b7e8390591a02"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/read_room2_tables.mjs",
+      "bytes": 3518,
+      "sha256": "41a98002ec514c24fcec20de66b6d15132526ab2cc77622bc36745dde87a352b"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/room_baselines.py",
+      "bytes": 17281,
+      "sha256": "d683d58513a3b96a071c48b59745aa96cd0497e94730a8b4d2606376c8c8f8da"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/room_pack_gpu.py",
+      "bytes": 8422,
+      "sha256": "ee65065cddb016058bb847cfd69ce096baa20240258f29f2a27eafb4692c8b86"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/room_pack.py",
+      "bytes": 17588,
+      "sha256": "ab2a9b8c2ec615a19251299263045cb7da666c9026ffc06f647fedd233019115"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/room2_runtime_pack.py",
+      "bytes": 10523,
+      "sha256": "accf1f2eb179a98c8e66ae96cd2eac95ce545e4e8bdab54560d2247c3286d8a8"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/room2_sprites.py",
+      "bytes": 20280,
+      "sha256": "60cd336e05128cac3006388ecb49a901fab670d9e60de0faecac24fc43e977bf"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/seedvr2_replicate_probe.mjs",
+      "bytes": 11294,
+      "sha256": "650d064c037bd56580f8e0c2278564fd39d9cd0abac8fd4986fd17dbe85a8c41"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/serve_seedvr2_probe.mjs",
+      "bytes": 3387,
+      "sha256": "5723396031c7e21c6ec6bd8016bc2ce9501871b626806406de98f888475b63a0"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/structural_sprite.py",
+      "bytes": 3171,
+      "sha256": "0d31d0dc2098bc2d53e68da5a06042e5596d6a1ccf70b01ce1f5f97bbfabfa14"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_animation_benchmark.py",
+      "bytes": 1407,
+      "sha256": "e8059251c591bcb02766fd02ae797a32a6ce94ff5abea6d6aa197737bfb3a39f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_cursor_blender_page.mjs",
+      "bytes": 6464,
+      "sha256": "8d1e9f39fb2571209c7d71afbd6a7422eea93e06e568e6bfb3d9e6d700c28c95"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_cursor_blender_sculpt.py",
+      "bytes": 4795,
+      "sha256": "3a42149f494bfdf7f04faa0227c141f3597b88ee73a6405171c957153936566a"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_cursor_clay_fitted.py",
+      "bytes": 5683,
+      "sha256": "07020a0ecdb04b73af92c659aaa62f2ceddc861880eeabdfb10165965afcfbbb"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_gpu_sprite_smoke.py",
+      "bytes": 3301,
+      "sha256": "15d173586d913ea1d3709013f87e6f7629d2a8566f13e6c161c353903af049f9"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_neural_sprite.py",
+      "bytes": 3202,
+      "sha256": "77fca973a0a50b4b728fcc6480e0ed4875ef5fab6efc0464c9f17d606aa2a4e5"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_room_baselines.py",
+      "bytes": 3283,
+      "sha256": "628caf6cc772ba386e3c19fbac5ede4464b674e58ae169b3dd922858cf331daa"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_room_pack.py",
+      "bytes": 1614,
+      "sha256": "8f2c051485704cac07dc3ecb540d2a757bff3cb19bd48f40499d2b4967ecdfd1"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_room2_sprites.py",
+      "bytes": 3814,
+      "sha256": "f77813ab6b99c58f445c95feeb434596371956e3f120344c7db5c66995062038"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_webp_runtime_pack.py",
+      "bytes": 5145,
+      "sha256": "48fa13bea611e444995bf3750c6d881ef5a5c75a3486debc953bea0c5c50557d"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_allgame.py",
+      "bytes": 30347,
+      "sha256": "4e82d10b07fd5d35e825bca8de11ba80d9d729feb5831376a5ed15dbbdc20d35"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_aspect_retry.py",
+      "bytes": 951,
+      "sha256": "d795f87ab09a841245e33a4f59364210f81cb6ef1f0283334bff75330b9806da"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_camera_refine.py",
+      "bytes": 10160,
+      "sha256": "3e11d7b3c8253bbf40a165b89e74450285b9e32728c1d52ce099951ceb354b68"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_catalog.py",
+      "bytes": 1168,
+      "sha256": "fe3111e05e82bd392dfdcb9149124043c88f4e23a66e49f9af32f21bad0789d3"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_cloud_viewer.py",
+      "bytes": 2964,
+      "sha256": "c5ba44da0fe56ce89dffea2bff978ae2dc1174b1812b87965845cb263ffa8cfd"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_conditioned.py",
+      "bytes": 7033,
+      "sha256": "1340b7a35f05fc7e2ac973cbc31e753198d5afff07fd0645bfd4aea3972d1460"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_depth_field.py",
+      "bytes": 8789,
+      "sha256": "fe8d27e985c130f75db51e7314bda3937775a5d28a89fd6043247f1b1096feed"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_flight_viewer.mjs",
+      "bytes": 11216,
+      "sha256": "aee48e475d4f1787ddb13a950bddf9d2507eccd968617e80f9d76015a9e9aafb"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_flight_viewer.py",
+      "bytes": 5654,
+      "sha256": "25b5b4fb02b730a4a5c8dd37e3d845864700a6a6091296729175312a2844d316"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_game_frames.py",
+      "bytes": 9820,
+      "sha256": "a4126709583c64a05eb70dd3940223ed432eff8a05cff87f2e3723e64646ba69"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_game_overlap.py",
+      "bytes": 11335,
+      "sha256": "2657474945f5c51163c82195e9df0fde11115be3f3830d5bc51f27c4cbb74b67"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_game_sfm.py",
+      "bytes": 10577,
+      "sha256": "dcbfc6d529c7715c4aa9f9857673146b77d535e9300bbcf5efd49cc006c84b35"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_geometry_audit.py",
+      "bytes": 3403,
+      "sha256": "5cd7f4dba64b07c0c27346bdd936ad14608cf7896ace1a6c994fddf8792ee195"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_gpu.py",
+      "bytes": 10205,
+      "sha256": "a12a246fca7254f0f039aa147bf78b0a11056aaf9bfb848a9bf918ae00332373"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_hybrid_prior.py",
+      "bytes": 6889,
+      "sha256": "a2dfc2e3eb916526f16a4c1e41d93de3e4f54055d355214edf586a05384cdf9a"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_merge_runs.py",
+      "bytes": 7951,
+      "sha256": "207170c3cdb25b4e7c02fed326773fa7d44e03c6a565feae4285d2767e74d25e"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_mvs.py",
+      "bytes": 4404,
+      "sha256": "05e2330856d949340e032fd4ffd65057f3801663d74279ba5a48db7789dbbbfe"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_neighborhood_prior.py",
+      "bytes": 7651,
+      "sha256": "9a350e9e4f050d3c7a7f8fbe094592b4f77698bbe64fa730cb43b52d8bfb624f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_neighborhood_sfm.py",
+      "bytes": 6888,
+      "sha256": "46b0e36a9fdffdc58a76b210312476bed9c812b90b660f9f59b85333c1775fe6"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_neighborhood.py",
+      "bytes": 3051,
+      "sha256": "5b0a572e81d8cf50b68dffab4efb002034820702abf33b13be1cc0dc55518ccf"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_neural_surface.py",
+      "bytes": 14019,
+      "sha256": "8bcdf6d4f52f066d5a29e6449dda92335997619cf86dba58dd25f9215f827b02"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_object_consistency.py",
+      "bytes": 7061,
+      "sha256": "42d55ae11675941aa3117685504f49988f1a15d6cd82fe6046374a2c805e727d"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_observed_support.py",
+      "bytes": 1641,
+      "sha256": "80c129e124bbaa854de2cb891c893c816e45b31542bf80fbfbb4027a4e8c109d"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_opening_cameras.py",
+      "bytes": 7677,
+      "sha256": "d270a964d7023b14d833fe78bfa2b9309def1a6044e25f53da4096030a0dd81a"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_opening_select.py",
+      "bytes": 2133,
+      "sha256": "14850c717f590d67dfef47adee50ee6a15a0eb4aed3eb88f2361717810a54c97"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_quality_server.py",
+      "bytes": 3626,
+      "sha256": "2ef4a19b7240ad3a487ae0dd4466efbb08d9d0c20ba16b14d256d3d44da441ef"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_register.py",
+      "bytes": 5593,
+      "sha256": "47e2b2802202041832dcd841ed439f07dcf1270ac7776dc6d0e855be0ef2908f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_render_check.py",
+      "bytes": 3154,
+      "sha256": "e0dfcd350e9f15555c04cafb422780a7714def02ba4a2fdd87929a12a8bb9c5f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_auto.py",
+      "bytes": 9591,
+      "sha256": "5e494c04e3062c003180741ac241804ef3e963e9b6fd05b5a31a01848f968680"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_conditioned.py",
+      "bytes": 7304,
+      "sha256": "91ba418229b9c6ec79081b36bcb896c589fc48decdfb0dc8f2d51fc1a06d2d98"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_dense_check.py",
+      "bytes": 2028,
+      "sha256": "6bddc2ab4570ad34ea246eb4ef0caf0499d26ccc2fdd92658d07f33ec2d90a71"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_dense.py",
+      "bytes": 16469,
+      "sha256": "814b8b1070b885573004bfb44f6e383d23330c1a2d3e2a5c17924e413e4309ae"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_frozen_check.py",
+      "bytes": 3051,
+      "sha256": "bd601abe767afd3fe03e4721e6edf0b203452423a9332d7e869b1f8ee9129f03"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_global_calibration.py",
+      "bytes": 10939,
+      "sha256": "aede9f13836504187c374ecbd6eb921e91107f66b7b48ab3d414746329133fe7"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_motion_audit.py",
+      "bytes": 1197,
+      "sha256": "ed8387ce4d2274f9f3eb8d414478a801ecd03ad15657e10b057433303bd204b1"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_nav_seed.py",
+      "bytes": 7540,
+      "sha256": "1217837b5efbb7aa512ccbb6df4125fc6723c704dc976d8d00056c75afab0487"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_pointmap_check.py",
+      "bytes": 6472,
+      "sha256": "5995583e5cf6d17e2b96d241b4e70b1dfb06017d2f9cb642214c4f81deffff20"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_pose_compare.py",
+      "bytes": 2672,
+      "sha256": "5eb564a1669433edee6c5713cb46f321b060084e2a9a0863247ed0c1da3e092a"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_pose_refine.py",
+      "bytes": 13380,
+      "sha256": "d022ba8943d30fff887cb9e764157bc5f5e52a237db65f913dbefe038d7e9a5c"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_prior_audit.py",
+      "bytes": 6559,
+      "sha256": "776ca325d1e4249a1635159847fa4a9cb5e4d572bd44f16b861f346a5797ef25"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_ray_bound.py",
+      "bytes": 1743,
+      "sha256": "8b28d737663c6398a80305ff4b90810c7c00575da412dea18ff4be5795256dfa"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_result.py",
+      "bytes": 6265,
+      "sha256": "dcc8c28e5c8a068c9e71a4c0bfb3350a301d558ee8129c674826946100c40c44"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_safe_bundle.py",
+      "bytes": 22007,
+      "sha256": "51f44e62e3fbe73fd553467e4f1ff830031a7318ffd0986a3ee54126529d7a51"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_scale_audit.py",
+      "bytes": 1441,
+      "sha256": "8869bcea928b38dce92619988594f38922277859b893f6b4a5e9c8889bf45522"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_sfm_calibrated.py",
+      "bytes": 5437,
+      "sha256": "399e42fe5b635668f4bbc68118bd03220317084c7f91430f85ebeb52636a8d97"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_sfm_corrected.py",
+      "bytes": 8285,
+      "sha256": "5093944c38afe17a848726173125d895138a587710669b173d0bad45decf1eb8"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_sfm_global.py",
+      "bytes": 7904,
+      "sha256": "e7175ded416ab357a75c58a11cee12562597a08fc63893d540d14fa6cfb9a844"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_sfm_holdout.py",
+      "bytes": 2502,
+      "sha256": "62ed1c816a83acbca700d6d74f1aa6f5d747e11f101f616e01690c445c060e2f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_sfm_merge_validate.py",
+      "bytes": 7403,
+      "sha256": "ad1bed2c054b0c153192ff22328af5374c99f488f4f69d3aab2aa03a28f93889"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_sfm_merge.py",
+      "bytes": 6947,
+      "sha256": "df88e23abc1d8a62e62eebb93bad8941541cd367feab49367c13cbb09f3b2aca"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_sfm_temporal.py",
+      "bytes": 11277,
+      "sha256": "2d3ddbeee0d1b92fbf4801fd518da9b06407f441c0459e0b978f938576e30c9b"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_sfm_viewer.py",
+      "bytes": 5969,
+      "sha256": "2ba94f43e49dd650a314467218f04f894ef58bf7e2cfee80557d9a4dc3ad4b9f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_sfm.py",
+      "bytes": 8859,
+      "sha256": "c6520534638bf89a2489895ba62dccee3349a8f15ea42269853eaf2eb51994ad"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_selected_stitch.py",
+      "bytes": 21769,
+      "sha256": "90e8446c76448cbd9b80e16643827ca2c7e8e14ac021c8903497aecf05512978"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_sparse.py",
+      "bytes": 5180,
+      "sha256": "542f336690f1e72ddbadb865532a2b1bddce39b50f43738c7d2b21a2f55fb983"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_tsdf.py",
+      "bytes": 20563,
+      "sha256": "79fdd3e6eb7c2e0c86476adaab94eff69defc4c852379332466a72e05a311caf"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_turn_calibration.py",
+      "bytes": 1038,
+      "sha256": "7aeff95214367a5b5f9984200351b3348ce923594b3eaf2daa12214058518448"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_zone_consistency.py",
+      "bytes": 1293,
+      "sha256": "daeb29de7d97ff90ff736957b58f9a2eb616604b8e2d6e578f694bf0042f7ba1"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_zone_map_server.py",
+      "bytes": 7851,
+      "sha256": "97bd722a9f43ef61947014c4e9db92628cdd84874fbc1525002cb03ea68c3ad8"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_zone_map.mjs",
+      "bytes": 9055,
+      "sha256": "19afd59ab73a99a12cf12ecb3aaed8bac99c3c7980636015f244532a778546cc"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_zone_routes.py",
+      "bytes": 9046,
+      "sha256": "699e1b8f59c0411fca521df324b607e8525d2e04799c4e9b8c2f16fcd827fafb"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/test_world_zone_webm.mjs",
+      "bytes": 4138,
+      "sha256": "d55e767ab2df353a494be499a84fc6e143a117c9ab4a7814edcb3e1c648a165f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/verify_neural_sprites.py",
+      "bytes": 4802,
+      "sha256": "9c145801e2546965abc79e6a51a54169a30efc981aff10e49033c26009d485eb"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/verify.py",
+      "bytes": 2202,
+      "sha256": "70676c3b4784cfe933f9e7362420f546809a2d17c8271f9bf6acc81340488f70"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/webp_runtime_pack.py",
+      "bytes": 7448,
+      "sha256": "4bbfd1d6f7a901c91dc7eb7a44436aa639b2104ff21b691e21c8332ac5b505e4"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_allgame.py",
+      "bytes": 44406,
+      "sha256": "02d83b4a7e910d1636b4591fc4a2a8d12e2b83bda7d782877da943f0fe218a16"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_aspect_retry.py",
+      "bytes": 4277,
+      "sha256": "8543aabf3a54140d13eee772831905c73b40ca4e2edef7582540aafec34d9c90"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_camera_refine.py",
+      "bytes": 22709,
+      "sha256": "b84d7966b493c3983a1a27bacdd5a6f553949f060195e9949beaec2c1fa05dac"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_catalog.py",
+      "bytes": 7224,
+      "sha256": "25b4d24898f86ab2c478170c393521df1c3a95f14653f1252bb3dd4fc8988e53"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_cloud_viewer.py",
+      "bytes": 13211,
+      "sha256": "b8476f5bba82c5a6c7359090005c838ce1eca6a3191b504f536a316bb2d8001b"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_conditioned_surface.py",
+      "bytes": 16369,
+      "sha256": "02ce436023e9b18cab2fef2724ab66faffd58a447c8335798dc84101a402d23f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_conditioned.py",
+      "bytes": 23510,
+      "sha256": "6bfc6281b4f044d6566cff89e6cd9149fe7f733c272d848184978286b4164f3e"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_depth_field.py",
+      "bytes": 16597,
+      "sha256": "360fffab98ce1e41943b82b7b2ce24d7b2c08dbd862555f2606495080660f461"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_extra_views.py",
+      "bytes": 52451,
+      "sha256": "1554abc3060fffd1a984cf9e3e5461d337d43a6302e33add8cb646d7b08a05d2"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_flight_viewer.py",
+      "bytes": 28402,
+      "sha256": "400782e26784d50a75065c7882bd9f193bfad8d15b3006f1cdfe8f412193799c"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_game_frames.py",
+      "bytes": 21214,
+      "sha256": "046a0787d26c4743a2f9c506190973ac5dc01d3092d26dc72fd10d7202ea7847"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_game_overlap.py",
+      "bytes": 22992,
+      "sha256": "fd352bef3fffe4374eb68f363c92a92887a552246a04887ea36bff1d11a98011"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_game_sfm.py",
+      "bytes": 28865,
+      "sha256": "7c73b4e587d00b077054f4de5b3a76cd23eb6e5a9bc3d85a837c2e7424e0c52b"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_gpu.py",
+      "bytes": 24934,
+      "sha256": "029fac76cb6a332fcd24a48bea218b2f90e8d5a3655b90730f003aac3a29156f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_hybrid_prior.py",
+      "bytes": 16631,
+      "sha256": "d1b032e67f9d13308289468252f057c943eec8fd73b7bbe226773b62866324a2"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_mapanything.py",
+      "bytes": 26435,
+      "sha256": "c46e3a9c78e09615735c1ae12a86f0db4912feb0ba6c9ff6ec38af561d5b68b2"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_merge_runs.py",
+      "bytes": 12288,
+      "sha256": "50a94bae8e1902cab18f603281d0bdccedf1a3df2473e63cf69294ebf34ee52a"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_mvs.py",
+      "bytes": 20189,
+      "sha256": "afc8a82ebd41f9bb622c35c3a4458f8c21e1f003fd78b794d42c59d32181f872"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_neighborhood_prior.py",
+      "bytes": 20796,
+      "sha256": "355fe8378990819d0f66dc112f85a852d2b1501959f807ebccbb9ca599e5199f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_neighborhood_sfm.py",
+      "bytes": 17942,
+      "sha256": "e6622598575c099df949db18833c48438009bcb57813da26ab5c9d11e2b085f8"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_neighborhood.py",
+      "bytes": 17919,
+      "sha256": "0d6a73fd063701b3961e415afa2580e7f98f2035a0568aae051000c1e0f6aa8f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_neural_surface.py",
+      "bytes": 40394,
+      "sha256": "1facf676f702bbaf8155358c080ebbe9ebdc50713025f23db8244438d0460d28"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_object_consistency.py",
+      "bytes": 26564,
+      "sha256": "f55b9ce523109d671200793bbea85af51b6425a2f879c561041714caced87cc2"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_opening_bridges.py",
+      "bytes": 15951,
+      "sha256": "239241d4b05adc54c0d18b5f2d1a885c40f9ab31164508b5b21c2480452516e3"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_opening_cameras.py",
+      "bytes": 16344,
+      "sha256": "f994c195e51cad6f55f39ee6b4d666205eb71e8412bc0b872a73abe9ccf9158c"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_opening_review.py",
+      "bytes": 12160,
+      "sha256": "ec2181b6c284fe08868b276dab3b7adbf375bca77dc6ecea6ed70870e678fc0b"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_opening_select.py",
+      "bytes": 5164,
+      "sha256": "1c2720dd629196151c23a7575d3c77d3ea596c7c957d3e057ff51eaff24c251a"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_opening_zone.py",
+      "bytes": 20085,
+      "sha256": "71669c41f90f7cdbf601aee59006f7fade1a1802b6e64458b0c26a174a895f58"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_quality_server.py",
+      "bytes": 16185,
+      "sha256": "98a4fe1a97e4ca5dc470dc0e5756cfc883110b055fce17b04cd79bb81b6b87de"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_quality.html",
+      "bytes": 30016,
+      "sha256": "7d6e154f5651c0f1af88d55032e0184aa70097737091db4f4dd72fc275724897"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_register.py",
+      "bytes": 10631,
+      "sha256": "cb9adbe619aabd964d8787424deb509e9539747267087da0c70679935b69b4ca"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_render_check.py",
+      "bytes": 19735,
+      "sha256": "131656132e87460fea002080fc2519d07046b41452810eb1d6bd85470b760fbf"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_auto.py",
+      "bytes": 24944,
+      "sha256": "1366c3d7266ffbc31030113ae32abbee38dcd2107436eebe105f0553bfc60087"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_capture_audit.py",
+      "bytes": 4424,
+      "sha256": "891962e850ad780fa0e28f7561b949b265c6a5f729a82c9335ab8912bcb4e190"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_capture_projection.py",
+      "bytes": 3088,
+      "sha256": "7e54c49f0d251a814b15e3a96bb5625b1cc100e65a6d8f983b4609e08e7af515"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_conditioned_package.py",
+      "bytes": 4577,
+      "sha256": "bed5edd51eff29a2c2773069ab6c5440587e781405c1ebafd4ee45ce3f2e3cb6"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_conditioned.py",
+      "bytes": 26646,
+      "sha256": "837380ce152c10d141b3e0e48533bec76106982314c8f1e1daea855c3b485f1f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_dense_check.py",
+      "bytes": 8728,
+      "sha256": "fffa4f53c8eba27f3960db6cf91bc064fda04d0ed2942c4436dcddf538b2ccfd"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_dense.py",
+      "bytes": 21703,
+      "sha256": "c315c3e3d5cf888b85150047948817b3b7c0f1aad3e9e8d03896bdb63a2367b4"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_frozen_check.py",
+      "bytes": 10745,
+      "sha256": "14a4c3c3990913776b5f36b0a4c827eb14970573a28b3ec1b5e406299aaaace5"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_global_calibration.py",
+      "bytes": 16414,
+      "sha256": "28b3a6a222295da7d755acc6e4e1e3fc6a7739f7b40b6617639cfd9a34c77466"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_heading_audit.py",
+      "bytes": 3764,
+      "sha256": "8ae9a34d780514477d8c64f613a476cebd4729fd04db9918b917330b99fb370c"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_motion_audit.py",
+      "bytes": 4373,
+      "sha256": "ce54825dff1160abbbafdda98a6ad969cb47f8c6236cb28e5d77716a4dfc0bd0"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_nav_seed.py",
+      "bytes": 33110,
+      "sha256": "7ab5dd66309b4c4814bdee5de5e9f174002256a4f41df66128a86334cade8f83"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_pan_motion.py",
+      "bytes": 4925,
+      "sha256": "ccd9552e2b2ba3f0fcb61af86a08327200b0c1eaae8661aab183fe301b17fbc3"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_pipeline_audit.py",
+      "bytes": 4082,
+      "sha256": "eb7938ebf5b7bb7ce370bab65d65bc8c4f851132adf1d564bd80236cc35bc016"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_pointmap_check.py",
+      "bytes": 4171,
+      "sha256": "777f5cd0af338609c605d23fa5bc73b4a9c7bf8cf9202f1b3627b9730bccb6f4"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_pose_compare.py",
+      "bytes": 6915,
+      "sha256": "64c03dfb5325729508cfd8567528906e074812d9b9e6991efb8800b7d13aff0d"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_pose_refine.py",
+      "bytes": 30554,
+      "sha256": "8282089b8a48984e9f6092b07c4425f9c33f962c291a78221c644d01ecad1994"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_prior_audit.py",
+      "bytes": 19382,
+      "sha256": "3cd536de264952b86163421ccbd0682b28dcf8b06c9d4aae8dbfef910c6a5dfa"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_ray_bound.py",
+      "bytes": 4550,
+      "sha256": "382314144b76c345ff083858becd012c26b5524c14e1a4d72010dee5f27e34bb"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_refine.py",
+      "bytes": 6198,
+      "sha256": "976fac5bda49bd91eaca827b8ac0996e7576c0c0bcad8e0835a71e8b7faabb7d"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_result.py",
+      "bytes": 22075,
+      "sha256": "f0fa4c7a89868b076d2ba76e2854ffc985a84119ecbf5eb992ca70fb74a1736f"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_safe_bundle.py",
+      "bytes": 22985,
+      "sha256": "f698148e0e9ba879630c61c6a1211aeaa2a5dc63f6ad06bb0fcc625dec801e96"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_scale_audit.py",
+      "bytes": 5445,
+      "sha256": "9c52b3ee52b17ffc7fe52b25d7c3306f26ebcdddb7f8fadc18ec77ea8db36c5b"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_sfm_calibrated.py",
+      "bytes": 13952,
+      "sha256": "8fd1714fcf29019fcbcef36a572ff588e24dda87a3215c337a6a81c4f13de074"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_sfm_corrected.py",
+      "bytes": 29336,
+      "sha256": "b95168c402ddc23ef6d605c8ef093a3520518a41487259e45509a26ecbe8aee6"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_sfm_global.py",
+      "bytes": 14070,
+      "sha256": "4ece502ecfffade6a9458492328a7eecf44c6058d5e06169d388f50d7d2e40fe"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_sfm_holdout.py",
+      "bytes": 17200,
+      "sha256": "36243c717efb6285c3789c209df6ca750dcd97b26e1a0a13ceb68ff884ca74e8"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_sfm_merge_validate.py",
+      "bytes": 15671,
+      "sha256": "e9deafd082ac18037eb32741f18d4f677140a22b5087a93de21080e487b69e61"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_sfm_merge.py",
+      "bytes": 17345,
+      "sha256": "6d92892dac27fddba44a728774937d4843e85b915840800618b14e5310de994c"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_sfm_temporal.py",
+      "bytes": 27986,
+      "sha256": "ea11759acee1b43cb136f0b95d49941f03765b32259a3b8510456e4f43c73bd3"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_sfm_viewer.py",
+      "bytes": 26735,
+      "sha256": "22d843b5fa60e49ff995ed0b9de4ef0d8731889df62316a4a9df807d52f58c25"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_sfm.py",
+      "bytes": 20389,
+      "sha256": "328aca9a712f8fcd4cd5be1710303a8494046d707630443380ab6843672ef186"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_selected_stitch.py",
+      "bytes": 55862,
+      "sha256": "7dd628046fdf94a4b3144af1ba222b7e47fbe011ba88dcdb40006da2fde048e3"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_sparse.py",
+      "bytes": 16920,
+      "sha256": "a85f7ce7b06c935621ffc4369921cddb7874c2a05c42197eecd6535d286a919d"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_tsdf.py",
+      "bytes": 43154,
+      "sha256": "b5447a8010fe55932a690f0fca7883904075015bc5d9b9f57e0d848b56d7165c"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_turn_calibration.py",
+      "bytes": 5748,
+      "sha256": "195dc79d45463e15efdbe27f27b23891a1f12281b6722b449e7a31055e20df01"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_zone_consistency.py",
+      "bytes": 6139,
+      "sha256": "7ee899492352e76d4b6b7cf6d92efe2888e9a0f10a7af29074c92599b842ce17"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_zone_map_server.py",
+      "bytes": 36708,
+      "sha256": "d4ea2b175bbd086f506626212eaad76d23c91fb51827c131a6d24acfe1601869"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_zone_map.html",
+      "bytes": 80067,
+      "sha256": "e37343a0875a9bcd1085fc0471b2e135acc1341692539bb72a4d5c1af77ea096"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_zone_routes.py",
+      "bytes": 17115,
+      "sha256": "94b9fd7293cac68ae70d1fdba89d84ccae84301e496eb8b4ac71dedf9d1b5308"
+    },
+    {
+      "component": "project-build-sources",
+      "path": "tools/upscaling/lab/scripts/world_zone_webm.py",
+      "bytes": 9990,
+      "sha256": "f90837996419790fabd1ebf55e717e111e715c8792f30daf63c2ca2c9622771f"
+    },
+    {
+      "component": "project-build-sources",
       "path": "tools/upscaling/masks/README.md",
       "bytes": 4254,
       "sha256": "6a401b167975f073325384eabfb07d57b3930007c791be33bf5391e510f43d35"
@@ -155350,8 +156568,8 @@
     {
       "component": "project-build-sources",
       "path": "tools/upscaling/README.md",
-      "bytes": 26370,
-      "sha256": "e493acbb3b546b6265a30a60553acc78001cb49f69ec2d5d47227c3d09ea549f"
+      "bytes": 26634,
+      "sha256": "ef0ce099d6473ad302a5ced90719a7b35e8d920d7a94d3220e2aafb0e2dc311e"
     },
     {
       "component": "project-build-sources",
@@ -155404,8 +156622,8 @@
     {
       "component": "project-build-sources",
       "path": "tools/upscaling/realesrnet/aws/manage-lab.mjs",
-      "bytes": 25740,
-      "sha256": "5876b2617fb80f1e0f6aa1036edd63672108841b6bf57091237bf1678e5a68d5"
+      "bytes": 25728,
+      "sha256": "c28f7eb8fa56fafccd3d0691a176dfd4ddf5695986b993125f16b82a38d4ae10"
     },
     {
       "component": "project-build-sources",
@@ -155464,8 +156682,8 @@
     {
       "component": "project-build-sources",
       "path": "tools/upscaling/realesrnet/batch/manage_batch.py",
-      "bytes": 32200,
-      "sha256": "0ef30c7ca75db11be79663b41939856139ab4190ca545427bf9e9e900d9f0a02"
+      "bytes": 32193,
+      "sha256": "e99d12688b1cb335f67bc6b9e9af4f6e0a328bf50769dca484343f9254696041"
     },
     {
       "component": "project-build-sources",
@@ -155482,8 +156700,8 @@
     {
       "component": "project-build-sources",
       "path": "tools/upscaling/realesrnet/batch/prepare-pilot-references.py",
-      "bytes": 7796,
-      "sha256": "75e9e0eabf3231c1d304bcf5d3fe0154699e1bff554d81399f2054dddd3f0f62"
+      "bytes": 7804,
+      "sha256": "c9614c8052ee741374c86f8f47cd1f9b4e0fdc764b592ff154ee6bcc00e260aa"
     },
     {
       "component": "project-build-sources",
@@ -155584,8 +156802,8 @@
     {
       "component": "project-build-sources",
       "path": "tools/upscaling/realesrnet/benchmarks/README.md",
-      "bytes": 7987,
-      "sha256": "f82de624f95b4f6ec019319bfdaa5a50455ca00beb9d2d5ab4de02d9bdb0b236"
+      "bytes": 7978,
+      "sha256": "1f7932bb0b5fe4f7df9378fdc79a645912e6946043ff220f229ca22120343646"
     },
     {
       "component": "project-build-sources",
@@ -155674,8 +156892,8 @@
     {
       "component": "project-build-sources",
       "path": "tools/upscaling/realesrnet/experiments/seedvr2/README.md",
-      "bytes": 13269,
-      "sha256": "35573dd4714364c047e3c8f96626d54b95efad4e7713353ec1df19cee951e7cc"
+      "bytes": 13504,
+      "sha256": "f416ac79ef0d74b33852f25f3ba30c1e424c5f62afb8192bad11cd64251e966b"
     },
     {
       "component": "project-build-sources",
@@ -155836,8 +157054,8 @@
     {
       "component": "project-build-sources",
       "path": "tools/upscaling/static/bulk.py",
-      "bytes": 26656,
-      "sha256": "c0a417e51ac41418a771551467190e7356af93147ba7d40aa9594df8d2d08524"
+      "bytes": 26649,
+      "sha256": "0e179905233835e8ec390e86ce5723aff668e22e3fffa9bafc9075d8099cb24f"
     },
     {
       "component": "project-build-sources",
@@ -155848,8 +157066,8 @@
     {
       "component": "project-build-sources",
       "path": "tools/upscaling/static/pilot.py",
-      "bytes": 22396,
-      "sha256": "2e4ced524823653c14cf4917498cc8e3c497af20089d7afda5884b46facea3bf"
+      "bytes": 22389,
+      "sha256": "b7c0aa050627ac3a050f732b21ec46f6abeee9d80d88c08904a67cccf1413fa9"
     },
     {
       "component": "project-build-sources",
@@ -155866,8 +157084,8 @@
     {
       "component": "project-build-sources",
       "path": "tools/upscaling/static/README.md",
-      "bytes": 15885,
-      "sha256": "cd34ebe4945f5d7240dc9f51c243792e7d9be46419ddfaf4f51354a5f382b71a"
+      "bytes": 15882,
+      "sha256": "58a9640b1bfa55ec22a01456255cf279c0f93d91cea808ce025905d9f36117d7"
     },
     {
       "component": "project-build-sources",
@@ -155896,8 +157114,8 @@
     {
       "component": "project-build-sources",
       "path": "vercel.json",
-      "bytes": 957,
-      "sha256": "0c843e9ca0b2719a29a828dec2f9bd38f64d8150053ed0aae37a9592e7719b39"
+      "bytes": 846,
+      "sha256": "6c8f79cfd1540fdc09770a2823f0fab1da11ee8111c16617c2cf0044a6bb7176"
     },
     {
       "component": "project-build-sources",
@@ -155938,8 +157156,8 @@
     {
       "component": "project-build-sources",
       "path": "web/hd-demo/config.json",
-      "bytes": 122,
-      "sha256": "0c25634a587ac098e3a39c3475f8bec66f1a9440679d3afa9ba3cb04de9af8a5"
+      "bytes": 42,
+      "sha256": "782f8eb5f05051d1f1552baa3192df614f4c17403a907042bd3f7dbcf3bfac57"
     },
     {
       "component": "project-build-sources",

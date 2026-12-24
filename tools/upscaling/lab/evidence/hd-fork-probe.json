@@ -1,0 +1,46 @@
+{
+  "private": true,
+  "sourceCommit": "cb7c522c184ae3ce8c7cd7596550ce398de70ad1",
+  "scratch": "/tmp/kilo/neverhood-fork-probe",
+  "unchangedSource": true,
+  "systemPackagesInstalled": false,
+  "nativeBuild": {
+    "compiler": "GCC 13",
+    "backend": "SDL 2.30.0",
+    "pngTheoraOggVorbisDetected": true,
+    "result": "failed",
+    "failure": "engines/neverhood/neverhood.cpp:247: itoa was not declared in this scope",
+    "configureFlags": "--disable-all-engines --enable-engine=neverhood --disable-detection-full --disable-sdlnet --disable-libcurl --disable-fluidsynth --disable-mt32emu --opengl-mode=none --with-sdl-prefix=/tmp/kilo/neverhood-fork-probe/sysroot/usr"
+  },
+  "decoderIsolation": {
+    "method": "Build same unchanged source with all game engines disabled; retain original Theora constructor using linker -u; initialize its original decoder through GDB inside the live SDL launcher. Not a full Neverhood gameplay run.",
+    "linkFlag": "-Wl,-u,_ZN5Video13TheoraDecoderC1Ev",
+    "gdbScript": "/tmp/kilo/neverhood-fork-probe/decoder.gdb",
+    "command": "xvfb-run -a env SDL_AUDIODRIVER=dummy gdb -batch -x /tmp/kilo/neverhood-fork-probe/decoder.gdb ./scummvm",
+    "inputSHA256": "e1c827601518efaa00158cfea82489f2520f47600b649d5790e8ded5e01e878e",
+    "conversion": "ffmpeg -i original.smk -an -pix_fmt yuv420p -c:v libtheora -q:v 7 probe.ogv",
+    "ffprobe": {
+      "frames": 3,
+      "width": 320,
+      "height": 240,
+      "fps": "1000/67",
+      "pixelFormat": "yuv420p"
+    },
+    "fileExists": true,
+    "loadStream": true,
+    "reportedFrameCountBeforeDecode": 0,
+    "isSeekable": false,
+    "isRewindable": false,
+    "seekToFrame0": false,
+    "rewind": false,
+    "sequentialDecodeFrameIndices": [
+      0,
+      1,
+      2
+    ],
+    "allThreeDecodedSurfacesNonNull": true,
+    "reportedFrameCountAfterDecode": 0,
+    "conclusion": "The decoder really decodes valid frames but supplies no total count, seek, or rewind contract. This confirms the source-audit mismatch; the radio puzzle itself was not executed.",
+    "encodingControl": "Default FFmpeg conversion selected YUV444, independently readable by ffprobe but rejected by this decoder with Only theora YUV420 is supported. Explicit yuv420p fixes that input issue, not the missing frame/seek contract."
+  }
+}

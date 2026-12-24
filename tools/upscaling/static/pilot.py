@@ -310,7 +310,7 @@ def run(prepared_root, catalog_root, output, nano_result):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--prepared-root", type=Path, default=ROOT.parent / "neverhood-upscaling/data/room2-hd")
+    parser.add_argument("--prepared-root", type=Path, default=ROOT / "tools/upscaling/lab/data/room2-hd")
     parser.add_argument("--catalog-root", type=Path, default=ROOT / "private-assets")
     parser.add_argument("--output", type=Path, required=True, help="Explicit output for diagnostic nearest-mask controls only")
     parser.add_argument("--nano-result", type=Path, default=ROOT / "private-assets/upscaling/gemini-experiments/static-pilot-v1-2096d1751ccd/jobs" / NANO_JOB / "result.json")

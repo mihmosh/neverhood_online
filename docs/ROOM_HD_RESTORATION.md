@@ -107,6 +107,10 @@ movies and cinematics belong to Task 2; sprite animation sequences remain here.
 
 ## Animation Direction After The First Pilot
 
+**Later decision (2026-10-21):** SeedVR2 was tested as the sequence-aware candidate
+and showed ghosting. RealESRNet was selected for all animations; its flicker remains
+unsolved. See the [restoration history](RESTORATION_HISTORY.md#sprite-animation).
+
 User review on 2026-10-18 found independent-frame neural animation restoration
 visibly unstable even when individual frames looked good. RealESRNet/RealESRGAN
 frame-wise outputs are now provisional baselines, not the intended final animation

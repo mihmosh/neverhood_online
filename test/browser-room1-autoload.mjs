@@ -4,7 +4,7 @@ import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || '/tmp/kilo/node_modules/playwright');
-const directory = '/home/mosha/neverhood-upscaling/data/room1-hd';
+const directory = new URL('../tools/upscaling/lab/data/room1-hd', import.meta.url).pathname;
 const functionalOnly = process.env.FUNCTIONAL_ONLY === '1';
 const dpr = Number(process.env.TEST_DPR || 1);
 const artifact = functionalOnly ? `automatic-functional-dpr${dpr}` : 'automatic';

@@ -3,7 +3,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 
 const root = path.resolve(import.meta.dirname, '..');
-const study = '/home/mosha/neverhood-upscaling/data/cursor-study';
+const study = path.join(root, 'tools/upscaling/lab/data/cursor-study');
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const output = path.resolve(process.argv.slice(2).find(arg => !arg.startsWith('--')) ?? path.join(root, 'private-assets/demo-cursor'));
 const allGestures = process.argv.includes('--all-gestures');

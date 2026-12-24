@@ -171,6 +171,10 @@ and duplicated edges; successful technical verification is not release approval.
 
 ## Full Corpus Batch
 
+**Status:** incomplete. The batch stopped on 2026-10-22 with 481 of 550 videos and
+16,055 of 55,270 frames complete. The worker no longer exists, so the commands below
+need new infrastructure. Results have not been visually reviewed.
+
 The explicit full-video request is separate from approval for in-game replacement.
 `create_bulk_plan.py` hashes and fully probes every original in the private video
 catalog, validating decoded ordinals, constant geometry, exact rational FPS and

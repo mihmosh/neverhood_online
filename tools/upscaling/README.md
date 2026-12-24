@@ -4,6 +4,9 @@ Public source, specifications and experiment records for Neverhood's HD assets.
 This is an offline asset-production workspace, not another game engine or a
 browser inference service. ScummVM remains responsible for gameplay.
 
+For results, decisions and unfinished work, start with the
+[restoration history](../../docs/RESTORATION_HISTORY.md).
+
 ## Structure
 
 | Directory | Purpose | Current Status |
@@ -13,6 +16,7 @@ browser inference service. ScummVM remains responsible for gameplay.
 | [gemini](gemini/README.md) | Opaque room-background candidates and canonical English handoff | Source-only preservation; one unified manual all-images review |
 | [static](static/README.md) | Offline foreground layers and standalone static props | Indexed bulk run: 31 processed contexts across 13 scenes; review and geometry holds retained |
 | [masks](masks/README.md) | Geometric masks, rendering coverage and boundary checks | Static image-guided refinement underway; animation policy unchanged |
+| [lab](lab/README.md) | First sprite, room, cursor and video experiments; world reconstruction | Research code; private data stays outside Git |
 | [benchmarks](realesrnet/benchmarks/README.md) | Comparable animation clips, provenance, metrics and visual review | Animation branch owns the code and ghosting investigation |
 | [configs](configs/README.md) | Shareable settings and manifest conventions | Sanitized experiment configuration, no credentials |
 | [references](references/README.md) | Deliberately published photographic references | Five existing backstage/set-photo candidates |

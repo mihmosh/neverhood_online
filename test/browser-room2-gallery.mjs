@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || '/tmp/kilo/node_modules/playwright');
-const root = '/home/mosha/neverhood-upscaling/data/room2-hd/baselines-v1';
+const root = new URL('../tools/upscaling/lab/data/room2-hd/baselines-v1', import.meta.url).pathname;
 const manifest = JSON.parse(await readFile(`${root}/manifest.json`, 'utf8'));
 const browser = await chromium.launch({ executablePath: '/usr/bin/google-chrome', headless: true });
 try {

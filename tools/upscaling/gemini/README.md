@@ -71,7 +71,8 @@ Existing manifests can contain absolute paths. Historical planners also require
 the private request template at
 `private-assets/upscaling/gemini-experiments/static-pilot-v1-2096d1751ccd/jobs/Scene1001-gemini-nano-banana-2.1-preservation-none-7cbaffb18ab8/request.json`.
 The earliest experiment planner additionally references a sibling
-`../neverhood-upscaling/data/` baseline. Those are real portability dependencies,
+`../neverhood-upscaling/data/` baseline, now `tools/upscaling/lab/data/` and still
+reachable through a local symbolic link at the old path. Those are real portability dependencies,
 not public downloads. Preserve original artifacts and hashes; arrange an audited
 path relocation/import before execution on another machine. Do not edit frozen
 manifests, discard submission history or silently regenerate missing templates.

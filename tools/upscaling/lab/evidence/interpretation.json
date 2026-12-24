@@ -1,0 +1,125 @@
+{
+  "private": true,
+  "experiment": "CPU SIFT / two-view pose / three-view held-out reprojection on original Neverhood Smacker navigation footage",
+  "sourceBinding": "974ab9a3f8f9411a21306ad4fe7742467eb510025274a9a2c5ec28c906990548",
+  "selection": "inputs/selection.json was empty and candidates were unreviewed. Visually reviewed contact sheets of the first 72 metadata candidates with 30-100 frames at 320x240, then selected two apparent forward approaches and two turns. These are exploratory selections, not owner-approved benchmark inputs; existing input manifests remain untouched.",
+  "reproduce": [
+    "python3 -m venv /tmp/kilo/neverhood-geometry-venv",
+    "/tmp/kilo/neverhood-geometry-venv/bin/pip install opencv-python-headless==5.0.0.93 numpy==2.5.4",
+    "/tmp/kilo/neverhood-geometry-venv/bin/python private-research/experiments/camera_geometry.py --survey",
+    "/tmp/kilo/neverhood-geometry-venv/bin/python private-research/experiments/camera_geometry.py --run"
+  ],
+  "artifacts": {
+    "full_numeric_results": "results.json",
+    "source_metadata": "survey-index.json",
+    "survey_images": [
+      "survey-0.jpg",
+      "survey-1.jpg",
+      "survey-2.jpg"
+    ],
+    "native_frames": [
+      "008a0861/frame-*.png",
+      "020c1001/frame-*.png",
+      "10090889/frame-*.png",
+      "200a8049/frame-*.png"
+    ],
+    "frames_per_clip": 19,
+    "number_of_clips": 4,
+    "indexing": "All frame numbers are zero-based decoded source indices. Triplet sample_indices refer to the 19 sampled frames; triplet frames refer to original source indices.",
+    "source_integrity": "All four original Smacker SHA-256 hashes verified against private-research/inputs/video-candidates.json; full source paths and hashes embedded in results.json. Native 320x240, no upscaling or restoration. ffmpeg rawvideo bgr24 decoding, one decoder thread; cv2 one CPU thread."
+  },
+  "definitions": {
+    "matches": "Mutual bidirectional SIFT descriptor matches, Lowe ratio <0.75.",
+    "essential_inliers": "findEssentialMat RANSAC at 1px, probability .999, assumed centered square-pixel K.",
+    "homography_inliers": "findHomography RANSAC at 1.5px.",
+    "rotation_inliers": "Rotation-only ray alignment with 400 seeded 3-ray Kabsch RANSAC trials; projected image error <1.5px.",
+    "positive_depth": "Triangulated essential-inlier points positive in both views, with recoverPose far-point threshold enlarged to 1e6 rather than default 50 unit-baseline distances.",
+    "reliable_points": "Descriptive screening label only, NOT ground-truth correctness: essential inlier, positive depth both views, max of two-view reprojection errors <1.5px, rotation-compensated ray angle >1 degree.",
+    "reprojection": "Median max-of-two-view pixel reprojection error among positive-depth E inliers. Same correspondences used for E and triangulation, so NOT independent validation.",
+    "outside_homography": "Number of screened points with forward residual >3px under the best fitted homography, not a complete statistical model selection test.",
+    "tracks": "Descriptor-only one-to-one adjacent-frame chains, NOT geometry-verified global tracks; length counts sampled observations.",
+    "triplet": "Cycle-consistent direct SIFT matches in all three pairings. Estimate E and triangulate endpoints; fit middle pose using PnP RANSAC on 2/3 of positive tracks. Evaluate remaining 1/3 middle image observations, unused by PnP. Endpoint E still uses all endpoint observations; this is local held-out middle-view validation, not independent global reconstruction."
+  },
+  "primary_results_f280": [
+    {
+      "clip": "008a0861",
+      "appearance": "Forward approach through textured clay courtyard",
+      "frames": [
+        0,
+        61
+      ],
+      "matches": 53,
+      "essential_inliers": 46,
+      "homography_inliers": 30,
+      "rotation_inliers": 3,
+      "positive_depth": 46,
+      "median_reprojection_px": 0.117,
+      "median_parallax_deg": 5.843,
+      "screened_points": 44,
+      "screened_outside_homography_3px": 8,
+      "screened_source_hull_fraction": 0.091,
+      "triplet_frames": [
+        0,
+        30,
+        61
+      ],
+      "cycle_tracks": 35,
+      "heldout_middle_tracks": 12,
+      "heldout_under_2px": 12,
+      "heldout_median_px": 0.245,
+      "descriptor_tracks_length_ge_5": 252,
+      "descriptor_tracks_length_ge_10": 40,
+      "focal_sensitivity": "At f=200/280/400: 50/46/46 E inliers, all positive; median parallax 6.72/5.84/4.22 degrees; screened points 48/44/42. Qualitative translation evidence survives, recovered metric geometry is uncalibrated."
+    },
+    {
+      "clip": "020c1001",
+      "appearance": "Forward approach toward red mushroom-like tree",
+      "frames": [
+        0,
+        26
+      ],
+      "matches": 58,
+      "essential_inliers": 49,
+      "homography_inliers": 17,
+      "rotation_inliers": 2,
+      "positive_depth": 49,
+      "median_reprojection_px": 0.276,
+      "median_parallax_deg": 6.458,
+      "screened_points": 45,
+      "screened_outside_homography_3px": 25,
+      "screened_source_hull_fraction": 0.244,
+      "triplet_frames": [
+        0,
+        13,
+        26
+      ],
+      "cycle_tracks": 37,
+      "heldout_middle_tracks": 12,
+      "heldout_under_2px": 12,
+      "heldout_median_px": 0.292,
+      "descriptor_tracks_length_ge_5": 309,
+      "descriptor_tracks_length_ge_10": 40,
+      "focal_sensitivity": "At f=200/280/400: 46/49/49 E inliers, all positive; median parallax 9.61/6.46/4.77 degrees; screened points 45/45/45."
+    }
+  ],
+  "degeneracy_and_negative_results": [
+    "Real approach short baseline 020c1001 frames0->2:207 matches,207 E inliers,197 positive but only0.205 degree median parallax and zero screened points. Dense adjacent matches do not imply useful depth.",
+    "Synthetic rotation of a real native frame:262 matches,262 E,261 homography/rotation inliers;184 positive yet0.031 degree median parallax and zero screened points.",
+    "Synthetic single-plane warp of the same frame:269 matches,268 E,266 homography inliers;254 positive yet0.219 degree median parallax and zero screened points.",
+    "Shuffled-correspondence negative control:269 matches,19 E,6 homography,5 positive;4 pass the simple screening. Small isolated point counts and large reported parallax can be false positives.",
+    "Real turning clip10090889 frames0->1:182 matches,178 E,177 H,172 rotation. At f280 it falsely looks depth-rich (178 screened,1.45 degrees), but at f400 it has zero screened points and0.07 degree median parallax. Do not classify this near-homographic pair as established translation.",
+    "Turning clip10090889 frames5->11 has short-local nonhomographic support (117 E/86 H,14 screened points outside H) but only2 matches at11->22 and zero cycle tracks across all three wide triplets. It is not a globally recovered trajectory.",
+    "Turning clip200a8049 frames0->1:79 matches,77 E/77 H/76 rotation,0.151 degree parallax,zero screened. Frames5->11 yields only30 E inliers and large inferred parallax, then overlap disappears: zero matches11->22 and zero wide-triplet cycle tracks. Global 3D recovery not demonstrated."
+  ],
+  "conclusion": "Original 320x240 footage is not universally rotation-only or a single planar warp: two inspected forward navigation clips contain usable, locally consistent nonplanar translation/parallax with local three-view pose prediction. This empirically supports attempting sparse local SfM on selected approaches. It does not establish dense reconstruction quality, calibrated metric structure, complete-scene coverage, cross-clip registration, a stable full camera trajectory, or suitability of any learned reconstruction method.",
+  "limitations": [
+    "Exploratory selection, four clips, no corpus-wide success rate.",
+    "Unknown focal length/pixel aspect/distortion; f200/280/400 sensitivity only. No calibration or self-calibration.",
+    "No bundle adjustment, scale recovery, loop closure, global optimization, dense depth, mesh, or held-out rendered-view test.",
+    "Homography and E fits have different residual models/degrees of freedom; inlier ratios alone are not a model-selection proof. Nonhomographic support plus parallax and local three-view prediction is stronger but still limited evidence.",
+    "Track counts refer to SIFT feature chains; distinct SIFT orientations or repeated texture may duplicate physical points. Three-view validation uses small held-out sets.",
+    "Original compressed/stop-motion footage and possible moving scene parts can violate rigidity. No manual static-region masks were applied.",
+    "Positive depth/reprojection measured on fitted endpoint matches is not independent validation, and uncalibrated planar motion can produce plausible recovered depth.",
+    "No colmap, system install, engine change, GPU, model weights, inference, or upload used. Only private scripts/results and /tmp/kilo venv were created."
+  ]
+}

@@ -7,7 +7,7 @@ import { join, resolve, sep } from 'node:path';
 const require = createRequire(import.meta.url);
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || '/tmp/kilo/node_modules/playwright');
 const gameDirectory = process.env.GAME_DATA_DIR || '/home/mosha/neverhood/extracted/app/DATA';
-const privateDirectory = await realpath('/home/mosha/neverhood-upscaling/data/room1-hd');
+const privateDirectory = await realpath(new URL('../tools/upscaling/lab/data/room1-hd', import.meta.url).pathname);
 const packDirectory = process.env.ROOM_PACK_DIR || join(privateDirectory, 'pack-v1');
 const artifactDirectory = await realpath(process.env.ROOM_PACK_ARTIFACT_DIR || privateDirectory);
 assert.ok(artifactDirectory === privateDirectory || artifactDirectory.startsWith(privateDirectory + sep), 'Artifacts must remain in the private room1-hd directory');

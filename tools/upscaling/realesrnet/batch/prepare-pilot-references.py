@@ -138,7 +138,7 @@ def prepare(batch, cache, sources):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--batch",type=Path,default=Path(__file__).resolve().parents[4] / "private-assets/upscaling/full-game-v1")
-    parser.add_argument("--cache",type=Path,default=Path("/home/mosha/neverhood-upscaling/data/animation-tests/realesrnet-20-v1"))
-    parser.add_argument("--sources",type=Path,default=Path("/home/mosha/neverhood-upscaling/data/animation-tests/inputs-v1"))
+    parser.add_argument("--cache",type=Path,default=Path(__file__).resolve().parents[2] / "lab/data/animation-tests/realesrnet-20-v1")
+    parser.add_argument("--sources",type=Path,default=Path(__file__).resolve().parents[2] / "lab/data/animation-tests/inputs-v1")
     args = parser.parse_args()
     prepare(args.batch.resolve(),args.cache.resolve(),args.sources.resolve())

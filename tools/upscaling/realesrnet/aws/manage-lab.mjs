@@ -86,7 +86,7 @@ async function upload() {
   for (const name of ['a.blb', 'c.blb', 'hd.blb', 'i.blb', 'm.blb', 's.blb', 't.blb']) {
     uploaded.push(await put(bucket, join(root, 'extracted/app/DATA', name), `sources/game/original-v1/${name}`));
   }
-  const probe = resolve(root, '../neverhood-upscaling/data/seedvr2-probe-v1');
+  const probe = resolve(root, 'tools/upscaling/lab/data/seedvr2-probe-v1');
   async function uploadTree(directory, prefix) {
     for (const entry of await readdir(directory, { withFileTypes: true })) {
       if (entry.name.startsWith('.')) continue;
@@ -99,7 +99,7 @@ async function upload() {
   await uploadTree(join(probe, 'input'), 'sources/probes/seedvr2-probe-v1/input');
   await uploadTree(join(probe, 'analysis'), 'results/replicate-seedvr2-probe-v1/analysis');
   for (const name of ['A-3b', 'C-3b-colorfix']) uploaded.push(await put(bucket, join(probe, 'runs', name, 'output.mp4'), `results/replicate-seedvr2-probe-v1/${name}/output.mp4`));
-  const release = resolve(root, '../neverhood-upscaling/data/hd-demo/nonvideo-zip-v2');
+  const release = resolve(root, 'tools/upscaling/lab/data/hd-demo/nonvideo-zip-v2');
   const manifest = await json(join(release, 'manifest.json'));
   const releaseFiles = [...manifest.files, ...Object.values(manifest.packs), { file: manifest.cursor },
     { file: 'cursor/sprite-sheet-128.png' }, { file: 'room1-original-preview-v2.webp' }, { file: 'room1-hd-preview-v2.webp' }];
@@ -211,7 +211,7 @@ async function probe7b() {
 async function planComparison() {
   if (process.env.NEVERHOOD_AWS_PLAN_ONLY !== '1') throw new Error('Comparison planning requires NEVERHOOD_AWS_PLAN_ONLY=1; SDK performs the explicit upload.');
   const current = await state(true), bucket = current.outputs.BucketName;
-  const directory = process.env.NEVERHOOD_COMPARISON_DIR ? resolve(process.env.NEVERHOOD_COMPARISON_DIR) : resolve(root, '../neverhood-upscaling/data/aws-seedvr2-comparison-v1/analysis');
+  const directory = process.env.NEVERHOOD_COMPARISON_DIR ? resolve(process.env.NEVERHOOD_COMPARISON_DIR) : resolve(root, 'tools/upscaling/lab/data/aws-seedvr2-comparison-v1/analysis');
   const resultName = process.env.NEVERHOOD_COMPARISON_PREFIX || 'comparison-v1';
   if (!/^[a-z0-9][a-z0-9-]{0,70}$/.test(resultName)) throw new Error('Unsafe comparison result name');
   const objects = [];
@@ -233,7 +233,7 @@ async function planComparison() {
 async function planTriplicate() {
   if (process.env.NEVERHOOD_AWS_PLAN_ONLY !== '1') throw new Error('Triplicate upload must use an explicit SDK plan');
   const current = await state(true), bucket = current.outputs.BucketName, objects = [];
-  const directory = resolve(root, '../neverhood-upscaling/data/seedvr2-triplicate-v1/input');
+  const directory = resolve(root, 'tools/upscaling/lab/data/seedvr2-triplicate-v1/input');
   for (const name of ['input.mp4', 'source-metadata.json', 'triplicate-mapping.json']) {
     objects.push(await put(bucket, join(directory, name), `sources/probes/seedvr2-triplicate-v1/input/${name}`,
       name === 'input.mp4' ? { sha256: '7848d6a64008e95e874c5f9c8e4b242aa81ad3018eedcf6acd00e7f203310f0a' } : {}));

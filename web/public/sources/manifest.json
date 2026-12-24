@@ -58,14 +58,14 @@
     },
     {
       "name": "project-build-sources.tar.xz",
-      "bytes": 3432596,
-      "sha256": "ebdb8b7b9c5d1131c1e197ac4e78223e1f4560f90cacd9d39f0fa753e404b1a8",
+      "bytes": 3916232,
+      "sha256": "ab3b4c071165877ec402f6b4539e641b92d2cfc5d3efecc1a45638fc8962fa15",
       "component": "project-build-sources",
       "archive": "project-build-sources.tar.xz",
       "part": 1,
       "parts": 1,
-      "archiveBytes": 3432596,
-      "archiveSha256": "ebdb8b7b9c5d1131c1e197ac4e78223e1f4560f90cacd9d39f0fa753e404b1a8"
+      "archiveBytes": 3916232,
+      "archiveSha256": "ab3b4c071165877ec402f6b4539e641b92d2cfc5d3efecc1a45638fc8962fa15"
     }
   ],
   "files": [
@@ -126,14 +126,14 @@
     },
     {
       "name": "project-build-sources.tar.xz",
-      "bytes": 3432596,
-      "sha256": "ebdb8b7b9c5d1131c1e197ac4e78223e1f4560f90cacd9d39f0fa753e404b1a8",
+      "bytes": 3916232,
+      "sha256": "ab3b4c071165877ec402f6b4539e641b92d2cfc5d3efecc1a45638fc8962fa15",
       "component": "project-build-sources",
       "archive": "project-build-sources.tar.xz",
       "part": 1,
       "parts": 1,
-      "archiveBytes": 3432596,
-      "archiveSha256": "ebdb8b7b9c5d1131c1e197ac4e78223e1f4560f90cacd9d39f0fa753e404b1a8"
+      "archiveBytes": 3916232,
+      "archiveSha256": "ab3b4c071165877ec402f6b4539e641b92d2cfc5d3efecc1a45638fc8962fa15"
     },
     {
       "name": "REBUILD.sh",
@@ -142,8 +142,8 @@
     },
     {
       "name": "inventory.json",
-      "bytes": 6559019,
-      "sha256": "933c56e7ef9f09a94ff59c733532d848fbae57f7999741044a49d6128765e57a"
+      "bytes": 6606072,
+      "sha256": "3b7d6c4581751db163c429b5cc55833030cc998942845119f085c03de6201cde"
     },
     {
       "name": "README.txt",
@@ -151,7 +151,7 @@
       "sha256": "c5d73cbd4bbdf5c8b598adea963cb4607c6269b450d3c5fb9e4fabc8cb298488"
     }
   ],
-  "totalBytes": 41192111,
+  "totalBytes": 41722800,
   "chunkMaximumBytes": 16777216,
   "runtimeRevision": "c546a4c80d2daf3bb1d5a3652279e26f762c0204",
   "extractorVersion": "1.9",

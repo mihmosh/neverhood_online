@@ -114,7 +114,7 @@ def upload_inputs():
     uploaded = []
     selected = [(LOCAL / item['file'], 'sources/full-game/realesrnet-inputs/embedded-v1/packs/' + Path(item['file']).name,
                  item['sha256']) for item in plan['packs']]
-    selected.append((ROOT.parent / 'neverhood-upscaling/data/room-baselines/models/RealESRNet_x4plus.pth',
+    selected.append((ROOT / 'tools/upscaling/lab/data/room-baselines/models/RealESRNet_x4plus.pth',
                      f'sources/models/realesrnet-x4plus/{MODEL_SHA256}.pth', MODEL_SHA256))
     for path, key, expected in selected:
         if digest(path) != expected:

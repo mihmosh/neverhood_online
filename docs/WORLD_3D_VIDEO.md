@@ -1,10 +1,11 @@
 # Task 2: World Reconstruction And HD Video
 
 Task split recorded on 2026-10-18. This task is independent of
-[HD backgrounds and sprites](ROOM_HD_RESTORATION.md). The working research project
-was `../../neverhood-upscaling/`; those research artifacts remain private under `data/`.
-This dated task split is historical. Current cutscene/navigation upscaling is
-still in progress. Gameplay uses the original Smacker resources retained in all
+[HD backgrounds and sprites](ROOM_HD_RESTORATION.md). The research code
+is in [tools/upscaling/lab](../tools/upscaling/lab/README.md); its artifacts remain private under `data/`.
+This dated task split is historical. Reconstruction was attempted on 2026-10-24/25
+and not accepted; the movie batch stopped incomplete on 2026-10-22. See the
+[restoration history](RESTORATION_HISTORY.md) for results. Gameplay uses the original Smacker resources retained in all
 seven S3-backed BLBs, not incomplete video experiments. Their byte-exact HTTPS
 delivery has been verified; see [the current release](DEPLOYMENT.md#current-hd-prototype-release).
 
@@ -39,9 +40,9 @@ rigged characters and new gameplay are not initial deliverables.
   established. The inspected Omega GLB is a colored point cloud with camera markers,
   not a textured mesh, upscaler, render-ready scene or complete world.
 
-Primary evidence lives in `../../neverhood-upscaling/evidence/interpretation.json`,
-`../../neverhood-upscaling/evidence/hd-fork-probe.json`, and
-`../../neverhood-upscaling/OMEGA_SPACE.md`. These record prior work, not new runs.
+Primary evidence lives in [interpretation.json](../tools/upscaling/lab/evidence/interpretation.json),
+[hd-fork-probe.json](../tools/upscaling/lab/evidence/hd-fork-probe.json), and
+[OMEGA_SPACE.md](../tools/upscaling/lab/docs/OMEGA_SPACE.md). These record prior work, not new runs.
 
 ## Workstream A: Geometry
 

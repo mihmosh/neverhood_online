@@ -8,7 +8,7 @@ import { prepareJob } from './assets-map.mjs';
 
 const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const root = path.join(repo, 'private-assets');
-const research = fs.realpathSync(path.join(repo, '../neverhood-upscaling'));
+const research = fs.realpathSync(path.join(repo, 'tools/upscaling/lab'));
 const data = fs.realpathSync(path.join(research, 'data'));
 const output = path.join(data, 'room-baselines', 'inputs');
 for (const directory of [path.dirname(output), output]) {

@@ -366,7 +366,7 @@ def prepare(root, prepared_root, catalog_root, output_root, background_check_pat
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "private-assets/upscaling/static-all-v1")
-    parser.add_argument("--prepared-root", type=Path, default=ROOT.parent / "neverhood-upscaling/data")
+    parser.add_argument("--prepared-root", type=Path, default=ROOT / "tools/upscaling/lab/data")
     parser.add_argument("--catalog-root", type=Path, default=ROOT / "private-assets")
     parser.add_argument("--background-check", type=Path, default=ROOT / "private-assets/upscaling/gemini-experiments/opaque-all-v1/bulk-check.json")
     parser.add_argument("--band-native", type=float, default=3)

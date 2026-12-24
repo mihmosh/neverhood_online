@@ -240,6 +240,8 @@ not the current full-game prototype above.
 Restoration work is split into two independent tasks:
 [HD backgrounds and sprites](docs/ROOM_HD_RESTORATION.md), and
 [world reconstruction and HD video](docs/WORLD_3D_VIDEO.md).
+The [restoration history](docs/RESTORATION_HISTORY.md) records what was tried, chosen
+and left unfinished.
 The [sprite research prompt](docs/SPRITE_UPSCALING_RESEARCH_PROMPT.md) defines the
 next model comparison; no best model or approved HD pack has been established.
 
@@ -247,7 +249,7 @@ For local first-room comparison, configure the private pack once when starting
 the development server:
 
 ```sh
-NEVERHOOD_ROOM_PACK_DIR=/home/mosha/neverhood-upscaling/data/room1-hd/pack-v1 npm run dev
+NEVERHOOD_ROOM_PACK_DIR="$PWD/tools/upscaling/lab/data/room1-hd/pack-v1" npm run dev
 ```
 
 Normal play then loads HD automatically, with only **HD / Original** and
@@ -268,8 +270,8 @@ and moves a small clipped 32x32 cursor canvas instead of repainting a screen-siz
 cursor overlay. The visible HD canvas remains 2560x1920; input coordinates and
 native cursor phase/hotspots are unchanged.
 
-The research producer is `../neverhood-upscaling/scripts/room_pack.py`; its private
-output is `../neverhood-upscaling/data/room1-hd/pack-v1/`. It prepares 34 main-screen
+The research producer is `tools/upscaling/lab/scripts/room_pack.py`; its private
+output is `tools/upscaling/lab/data/room1-hd/pack-v1/`. It prepares 34 main-screen
 resources with the actual room palette, constructor capacities, frame ordinals and
 mirrored variants. `--run` resumes completed neural jobs; `--verify` requires both
 backgrounds and the complete prepared raster set. Incomplete packs remain visibly

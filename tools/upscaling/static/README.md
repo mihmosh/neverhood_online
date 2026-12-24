@@ -87,7 +87,7 @@ python3 tools/upscaling/static/pilot.py --output private-assets/upscaling/static
 ```
 
 The default prepared-data root is
-`../neverhood-upscaling/data/room2-hd`. An explicit `--output` is now required so this
+`tools/upscaling/lab/data/room2-hd`. An explicit `--output` is now required so this
 historical nearest-mask control generator cannot be mistaken for the final path.
 The original frozen run remains in ignored
 `private-assets/upscaling/static-layers/scene1002-v3`.

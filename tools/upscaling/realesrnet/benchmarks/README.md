@@ -65,9 +65,9 @@ image quality can be drawn from failed infrastructure runs.
 ## Private Artifacts
 
 Earlier scripts, input frames, model responses, previews and reports remain in
-the external `neverhood-upscaling` workspace. Do not copy raw responses into Git:
+the ignored `data/` folder of the [lab](../../lab/README.md). Do not copy raw responses into Git:
 they can contain input media, temporary output URLs or other private information.
-Migration of the probe code and reusable synthetic tests is still pending.
+The probe code is in the lab's `scripts/` folder.
 
 ## AWS L4: 3B Versus Normal 7B
 
